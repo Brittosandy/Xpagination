@@ -23,11 +23,15 @@ export default function EmployeePagination() {
   const totalPages = Math.ceil(employees.length / rowsPerPage);
 
   const handlePrevious = () => {
-    if (currentPage > 1) setCurrentPage(currentPage - 1);
+    if (currentPage > 1) {
+      setCurrentPage(currentPage - 1);
+    }
   };
 
   const handleNext = () => {
-    if (currentPage < totalPages) setCurrentPage(currentPage + 1);
+    if (currentPage < totalPages) {
+      setCurrentPage(currentPage + 1);
+    }
   };
 
   return (
@@ -57,11 +61,7 @@ export default function EmployeePagination() {
       </table>
 
       <div className="pagination">
-        <button
-          onClick={handlePrevious}
-          disabled={currentPage === 1}
-          className="btn"
-        >
+        <button onClick={handlePrevious} className="btn">
           Previous
         </button>
 
